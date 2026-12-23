@@ -63,7 +63,7 @@ Those surfaces belong to later phases once the apprt contract is stable.
 ## Runtime bridge target
 
 The next useful merge with
-`/Users/tester/Libraxis/vibecrafted/vibecrafted-app` is not a UI copy. It
+`/workspace/vibecrafted/vibecrafted-app` is not a UI copy. It
 is a shared control-plane contract:
 
 - `vc_` owns the terminal emulator, panes, tabs, local frame runtime, and

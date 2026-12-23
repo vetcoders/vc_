@@ -34,6 +34,7 @@ vgcore.*
 zig-cache/\nzig-out/\n.zig-cache/
 .zig-pkg/
 /zig-pkg
+/main_vc_mux
 
 # vc-mux-monitor local build artifacts (produced by build_app.sh / swiftc).
 # The source (VcMuxMonitor.swift, smoke_test.py, build_app.sh) stays tracked;
